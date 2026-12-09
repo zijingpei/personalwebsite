@@ -1,0 +1,16 @@
+Source images
+
+All images extracted unchanged from the user-supplied BiotechBeauty x USC MSMKT 2026 (1).pdf.
+
+product-collection.png: page 17
+biomeblush.png: page 5
+biomebronze.png: page 5
+biomebeam.png: page 5
+biomebounce.png: page 5
+retail-display.png: page 8
+makeup-experience.png: page 8
+brand-beauty.png: page 4 (additional source asset)
+
+Existing brand photographs are reference imagery, not documentation of the proposed BioBeyond event. No AI-generated product images were used.
+
+Page background interprets the brand deck's pink palette as a readable pale-to-rose gradient: #fbe6f5, #f4b9e2, #df8acb. Dark berry typography is used for contrast.

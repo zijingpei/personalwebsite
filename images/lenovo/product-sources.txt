@@ -1,0 +1,17 @@
+Official product images
+
+Source: Lenovo CES 2024 press kit
+https://news.lenovo.com/press-kits/ces-2024/
+
+Original image archive:
+https://media.lenovonews.fiestic.com/2024/01/08031548/Yoga-9i-2-in-1-14-9.zip
+
+Model: Lenovo Yoga 9i 2-in-1 Gen 9 (14-inch), Luna Grey.
+The original official PNG files are used unchanged.
+
+yoga-laptop.png: laptop view
+yoga-official-hero.png: rear / lid view
+yoga-tablet.png: tablet mode
+yoga-tent.png: tent mode
+
+teamwork.png, prototyping.png and pitch.png are AI-generated imagined campaign scenes. They are not Lenovo product photography or event documentation.

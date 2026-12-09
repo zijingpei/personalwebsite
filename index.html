@@ -39,27 +39,71 @@
 <main class="page">
 
 <!-- LEFT COLUMN -->
-<aside class="left-column">
+<aside class="left-column sidebar">
 
-  <h1>Yue Hu</h1>
+  <h1 class="sidebar-logo">Yue Hu</h1>
 
-<nav class="project-list">
-  <a href="manifesto.html" class="project1">Manifesto - 原创</a>
-  <a href="skymap.html" class="project2">Skymap - The Universe on the Go Board</a>
-  <a href="home.html" class="project3">Book Design - Home</a>
-  <a href="bikesharing.html" class="project4">Social Compaign - Hello Travel Bike-sharing </a>
-  <a href="collection.html" class="project5">Book Design - 50 Ways In</a>
-  <a href="paperskyline.html" class="project6">Identity Design - Paper Skyline</a>
-  <a href="woundkiss.html" class="project7">Brochure Design - Wound Kiss</a>
-  <a href="talktome.html" class="project8">Poster Design - Talk to Me</a>
-  <a href="thesis.html" class="project9">Parsons Thesis  - Folded Narratives: A Wearable Autobiography</a>
-  <br>
-  <h1 class="website">Interactive Website</h1> 
-  <a href="https://nancyyyhu.github.io/core-2-interaction/studio/project-2/" class="project10">- Brochure of Youth</a>
-  <a href="https://nancyyyhu.github.io/core-2-interaction/studio/project-3/" class="project11">- Dog Run Park</a>
-</nav>
+  <nav class="nav-group project-list" aria-label="Graphic Design">
+    <h2>Graphic Design</h2>
 
-<p class="copyright">© Parsons Yue Hu</p>
+    <a href="manifesto.html" class="project1">
+      Manifesto - 原创
+    </a>
+
+    <a href="skymap.html" class="project2">
+      Skymap - The Universe on the Go Board
+    </a>
+
+    <a href="home.html" class="project3">
+      Book Design - Home
+    </a>
+
+    <a href="bikesharing.html" class="project4">
+      Social Compaign - Hello Travel Bike-sharing
+    </a>
+
+    <a href="collection.html" class="project5">
+      Book Design - 50 Ways In
+    </a>
+
+    <a href="paperskyline.html" class="project6">
+      Identity Design - Paper Skyline
+    </a>
+
+    <a href="woundkiss.html" class="project7">
+      Brochure Design - Wound Kiss
+    </a>
+
+    <a href="talktome.html" class="project8">
+      Poster Design - Talk to Me
+    </a>
+
+    <a href="thesis.html" class="project9">
+      Parsons Thesis - Folded Narratives: A Wearable Autobiography
+    </a>
+  </nav>
+
+  <nav class="nav-group project-list" aria-label="Marketing Projects">
+    <h2>Marketing Projects</h2>
+
+    <a href="archer.html" class="project10">
+      - Archer Aviation
+    </a>
+
+    <a href="lenova.html" class="project11">
+      - Lenova Yoga
+    </a>
+
+    <a href="biobeauty.html" class="project12">
+      - Biobeauty
+    </a>
+
+    <a href="earthmeal.html" class="project13">
+      - Earthmeal
+    </a>
+  </nav>
+
+  <p class="copyright">© Parsons Yue Hu</p>
 
 </aside>
 
@@ -390,6 +434,80 @@ h1 {
     font-size: 1rem;
   }
 }
+
+/* 主页左侧导航 */
+.left-column.sidebar {
+  min-width: 0;
+  gap: 0;
+}
+
+.left-column .sidebar-logo {
+  font-family: "Imperial Script", cursive;
+  font-size: 58px;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 60px;
+  color: #f5eee8;
+}
+
+.left-column .nav-group {
+  display: block;
+  margin: 0 0 32px;
+}
+
+.left-column .nav-group h2 {
+  font-family: "Hastegi", Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 13px;
+  color: #e7ddcf;
+}
+
+.left-column .nav-group a {
+  display: block;
+  margin-left: 0;
+  font-family: "Hastegi", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.9;
+  white-space: normal;
+  overflow-wrap: break-word;
+  color: #f5eee8;
+  text-decoration: none;
+  opacity: 1;
+  transition: opacity .3s;
+}
+
+.left-column .nav-group a:hover {
+  opacity: .65;
+}
+
+.left-column .nav-group a.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 电脑端：左侧列表超出屏幕时可以独立滚动 */
+@media (min-width: 901px) {
+  .left-column.sidebar {
+    position: sticky;
+    top: 28px;
+    align-self: start;
+    max-height: calc(100vh - 56px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+}
+
+/* 手机端 */
+@media (max-width: 900px) {
+  .left-column .sidebar-logo {
+    margin-bottom: 25px;
+  }
+}
+
 </style>
 
 <script>

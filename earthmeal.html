@@ -1,0 +1,1308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earthmeal — Yue Hu</title>
+
+<style>
+@font-face {
+    font-family: 'Hastegi';
+    src: url('Hastegi.ttf') format('truetype');
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap');
+
+:root {
+    --cream: #f5eee8;
+    --dark: #29271f;
+    --muted: #776f5f;
+    --accent: #8b9566;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        linear-gradient(135deg, #d5c7a9 0%, #b9ad8d 45%, #8d8c6e 100%);
+    color: var(--cream);
+    font-family: 'Hastegi', Arial, sans-serif;
+    min-height: 100vh;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(35, 32, 24, 0.22);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* TOP BAR */
+
+.top-bar {
+    position: fixed;
+    top: 25px;
+    right: 40px;
+    z-index: 10;
+    display: flex;
+    gap: 22px;
+    align-items: center;
+}
+
+.top-bar a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: opacity .3s;
+}
+
+.top-bar a:hover {
+    opacity: .55;
+}
+
+/* MAIN LAYOUT */
+
+.container {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 65px;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 100px 55px 80px;
+}
+
+/* LEFT NAVIGATION */
+
+.sidebar {
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+    padding-top: 5px;
+}
+
+.logo {
+    font-family: 'Imperial Script', cursive;
+    font-size: 55px;
+    font-weight: 400;
+    margin-bottom: 60px;
+    color: var(--cream);
+}
+
+.nav-group {
+    margin-bottom: 32px;
+}
+
+.nav-group h2 {
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+    color: #e7ddcf;
+}
+
+.nav-group a {
+    display: block;
+    text-decoration: none;
+    color: var(--cream);
+    font-size: 14px;
+    line-height: 1.9;
+    opacity: .75;
+    transition: opacity .3s;
+}
+
+.nav-group a:hover,
+.nav-group a.active {
+    opacity: 1;
+}
+
+.nav-group a.active {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* PROJECT CONTENT */
+
+.content {
+    min-width: 0;
+}
+
+.project-header {
+    padding-bottom: 40px;
+}
+
+.project-number {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    opacity: .8;
+    margin-bottom: 18px;
+}
+
+.project-title {
+    font-size: clamp(48px, 7vw, 90px);
+    line-height: .95;
+    font-weight: 400;
+    letter-spacing: -3px;
+    margin-bottom: 20px;
+}
+
+.project-subtitle {
+    font-size: 17px;
+    letter-spacing: 1px;
+    opacity: .85;
+}
+
+.hero-image {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 65px;
+    border-radius: 2px;
+}
+
+/* INTRODUCTION */
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    margin-bottom: 85px;
+}
+
+.section-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    opacity: .8;
+}
+
+.intro-grid h2,
+.section-heading {
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.intro-grid p,
+.section-description {
+    font-size: 15px;
+    line-height: 1.9;
+    opacity: .9;
+}
+
+/* SECTION */
+
+.project-section {
+    margin-bottom: 90px;
+}
+
+.section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid rgba(245,238,232,.45);
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.section-index {
+    font-size: 12px;
+    letter-spacing: 2px;
+    opacity: .7;
+}
+
+/* BIG IDEA */
+
+.idea-panel {
+    background: rgba(245,238,232,.14);
+    padding: 55px 45px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.idea-panel .small-label {
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.idea-panel h2 {
+    font-size: clamp(35px, 5vw, 65px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.idea-panel p {
+    margin-top: 22px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* THREE COLUMNS */
+
+.three-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    border-top: 1px solid rgba(245,238,232,.5);
+    padding-top: 18px;
+}
+
+.info-card .number {
+    font-size: 12px;
+    letter-spacing: 2px;
+    opacity: .7;
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: .85;
+}
+
+/* IMAGE GALLERY */
+
+.image-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.image-grid .wide {
+    grid-column: span 2;
+    height: 420px;
+}
+
+.image-caption {
+    font-size: 12px;
+    letter-spacing: 1px;
+    opacity: .75;
+    margin-top: 12px;
+    margin-bottom: 25px;
+}
+
+/* CAMPAIGN TIMELINE */
+
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.timeline-card {
+    padding: 25px;
+    background: rgba(245,238,232,.12);
+    min-height: 230px;
+}
+
+.timeline-card .date {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+    opacity: .75;
+}
+
+.timeline-card h3 {
+    font-size: 21px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.timeline-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* BUDGET */
+
+.budget-row {
+    display: grid;
+    grid-template-columns: 1.5fr .7fr .6fr;
+    gap: 20px;
+    padding: 17px 0;
+    border-bottom: 1px solid rgba(245,238,232,.3);
+    font-size: 14px;
+}
+
+.budget-row.header {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    opacity: .7;
+}
+
+.budget-total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    font-size: 24px;
+}
+
+/* KPI */
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.kpi {
+    padding: 25px 20px;
+    background: rgba(245,238,232,.13);
+}
+
+.kpi strong {
+    display: block;
+    font-size: 34px;
+    font-weight: 400;
+    margin-bottom: 13px;
+}
+
+.kpi span {
+    display: block;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+.footer {
+    border-top: 1px solid rgba(245,238,232,.4);
+    padding-top: 25px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    letter-spacing: 1px;
+    opacity: .8;
+}
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 100px 30px 60px;
+    }
+
+    .sidebar {
+        position: relative;
+        top: auto;
+    }
+
+    .logo {
+        margin-bottom: 25px;
+    }
+
+    .nav-group {
+        display: none;
+    }
+
+    .intro-grid {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .top-bar {
+        top: 18px;
+        right: 20px;
+    }
+
+    .container {
+        padding: 85px 20px 40px;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .intro-grid,
+    .three-grid,
+    .timeline,
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .image-grid .wide {
+        grid-column: span 1;
+        height: 260px;
+    }
+
+    .image-grid img {
+        height: 260px;
+    }
+
+    .idea-panel {
+        padding: 35px 20px;
+    }
+
+    .budget-row {
+        grid-template-columns: 1.3fr .7fr .5fr;
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .footer {
+        gap: 15px;
+        flex-direction: column;
+    }
+}
+
+/* 正文与卡片说明 */
+.intro-grid p,
+.section-description,
+.idea-panel p,
+.info-card p,
+.timeline-card p,
+.kpi span {
+    font-size: 19px;
+    font-weight: 600;
+    opacity: 1;
+}
+
+/* 项目副标题 */
+.project-subtitle {
+    font-size: 20px;
+    font-weight: 600;
+    opacity: 1;
+}
+
+/* 顶部与侧边导航 */
+.top-bar a,
+.nav-group a {
+    font-size: 18px;
+    font-weight: 600;
+    opacity: 1;
+}
+
+/* 章节标签、编号、图片说明和日期 */
+.nav-group h2,
+.project-number,
+.section-label,
+.section-index,
+.idea-panel .small-label,
+.info-card .number,
+.image-caption,
+.timeline-card .date {
+    font-size: 16px;
+    font-weight: 600;
+    opacity: 1;
+}
+
+/* 预算表 */
+.budget-row {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.budget-row.header {
+    font-size: 16px;
+    font-weight: 700;
+    opacity: 1;
+}
+
+/* 页脚 */
+.footer {
+    font-size: 16px;
+    font-weight: 600;
+    opacity: 1;
+}
+
+/* 手机端预算表 */
+@media (max-width: 600px) {
+    .budget-row {
+        font-size: 17px;
+    }
+
+    .budget-row.header {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 901px) {
+    .sidebar {
+        max-height: calc(100vh - 120px);
+        overflow-y: auto;
+        scrollbar-width: thin;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+</div>
+
+<div class="container">
+
+    <!-- LEFT NAVIGATION -->
+    <aside class="sidebar">
+
+    <div class="logo">Yue Hu</div>
+
+    <div class="nav-group">
+        <h2>Portfolio</h2>
+        <a href="index.html">All Projects</a>
+    </div>
+
+    <nav class="nav-group project-list" aria-label="Graphic Design">
+        <h2>Graphic Design</h2>
+
+        <a href="manifesto.html" class="project1">
+            Manifesto - 原创
+        </a>
+
+        <a href="skymap.html" class="project2">
+            Skymap - The Universe on the Go Board
+        </a>
+
+        <a href="home.html" class="project3">
+            Book Design - Home
+        </a>
+
+        <a href="bikesharing.html" class="project4">
+            Social Compaign - Hello Travel Bike-sharing
+        </a>
+
+        <a href="collection.html" class="project5">
+            Book Design - 50 Ways In
+        </a>
+
+        <a href="paperskyline.html" class="project6">
+            Identity Design - Paper Skyline
+        </a>
+
+        <a href="woundkiss.html" class="project7">
+            Brochure Design - Wound Kiss
+        </a>
+
+        <a href="talktome.html" class="project8">
+            Poster Design - Talk to Me
+        </a>
+
+        <a href="thesis.html" class="project9">
+            Parsons Thesis - Folded Narratives: A Wearable Autobiography
+        </a>
+    </nav>
+
+    <nav class="nav-group project-list" aria-label="Marketing Projects">
+        <h2>Marketing Projects</h2>
+
+        <a href="archer.html" class="project10">
+            - Archer Aviation
+        </a>
+
+        <a href="lenova.html" class="project11">
+            - Lenova Yoga
+        </a>
+
+        <a href="biobeauty.html" class="project12">
+            - Biobeauty
+        </a>
+
+        <a href="earthmeal.html"
+           class="project13 active"
+           aria-current="page">
+            - Earthmeal
+        </a>
+    </nav>
+
+</aside>
+
+
+    <!-- RIGHT CONTENT -->
+    <main class="content">
+
+        <!-- PROJECT TITLE -->
+        <header class="project-header">
+
+            <div class="project-number">Marketing Strategy / 2026</div>
+
+            <h1 class="project-title">Earthmeal</h1>
+
+            <p class="project-subtitle">
+                Earth to Bowl — An Earth Day Brand Activation
+            </p>
+
+        </header>
+
+
+        <!-- HERO IMAGE -->
+        <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1800"
+            alt="Fresh and colorful plant-based food bowl"
+        >
+
+
+        <!-- PROJECT OVERVIEW -->
+        <section class="intro-grid">
+
+            <div>
+                <div class="section-label">01 / Project Overview</div>
+
+                <h2>Fuel a Healthier Generation.</h2>
+
+                <p>
+                    Earthmeal is a plant-based food brand activation concept
+                    designed to introduce nutritious, convenient meal options
+                    to health-conscious Gen Z consumers in Los Angeles.
+                    The campaign transforms Earth Day into an opportunity
+                    to connect food, wellness, and sustainability.
+                </p>
+            </div>
+
+            <div>
+                <div class="section-label">Project Details</div>
+
+                <h2>Campaign at a Glance</h2>
+
+                <p>
+                    <strong>Brand:</strong> Earthmeal<br>
+                    <strong>Campaign:</strong> Earth to Bowl<br>
+                    <strong>Audience:</strong> Gen Z, ages 18–27<br>
+                    <strong>Location:</strong> Santa Monica, Los Angeles<br>
+                    <strong>Event Date:</strong> April 22, 2027<br>
+                    <strong>Budget:</strong> $5,000
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- BUSINESS OBJECTIVE -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">02 / Business Objective</div>
+                <div class="section-index">01</div>
+            </div>
+
+            <h2 class="section-heading">
+                From First Taste to Lasting Connection.
+            </h2>
+
+            <p class="section-description">
+                The primary objective is to drive product trial and turn
+                first-time tasters into potential customers. The campaign
+                focuses on health-conscious Gen Z consumers who value
+                nutritious food, convenience, and quality.
+            </p>
+
+            <div style="height:30px;"></div>
+
+            <div class="three-grid">
+
+                <div class="info-card">
+                    <div class="number">01</div>
+                    <h3>Target Audience</h3>
+                    <p>
+                        Health-conscious Gen Z, ages 18–27,
+                        based in the Los Angeles area.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">02</div>
+                    <h3>Consumer Insight</h3>
+                    <p>
+                        Young consumers prioritize wellness but need
+                        convenient meal options that fit busy lifestyles.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">03</div>
+                    <h3>Media Behavior</h3>
+                    <p>
+                        Active on Instagram and TikTok, with an interest
+                        in quality products and shareable experiences.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BIG IDEA -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">03 / Big Idea & Brand Fit</div>
+                <div class="section-index">02</div>
+            </div>
+
+            <div class="idea-panel">
+
+                <div class="small-label">THE CAMPAIGN CONCEPT</div>
+
+                <h2>Grab Some Earth.<br>Give Some Back.</h2>
+
+                <p>
+                    An Earth Day pop-up where Gen Z can taste plant-based
+                    superfoods, explore ingredients from the earth,
+                    and take one small action for a healthier planet.
+                </p>
+
+            </div>
+
+            <div class="three-grid">
+
+                <div class="info-card">
+                    <div class="number">01 / FOOD AS MEDICINE</div>
+                    <h3>Nutrition First</h3>
+                    <p>
+                        Highlight nutritious, plant-based ingredients
+                        through an approachable sampling experience.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">02 / CONNECTION TO EARTH</div>
+                    <h3>Small Actions Matter</h3>
+                    <p>
+                        Connect everyday food choices with meaningful
+                        sustainability actions.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">03 / BRAND PERSONALITY</div>
+                    <h3>Playful & Social</h3>
+                    <p>
+                        Create an interactive, approachable,
+                        and social-media-friendly brand experience.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EVENT EXPERIENCE -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">04 / Event Experience</div>
+                <div class="section-index">03</div>
+            </div>
+
+            <h2 class="section-heading">
+                A Morning to Move, Taste & Give Back.
+            </h2>
+
+            <p class="section-description">
+                An immersive outdoor wellness morning party on Earth Day,
+                designed around three simple actions: Do, Taste, and Take Home.
+            </p>
+
+            <div style="height:30px;"></div>
+
+            <div class="image-grid">
+
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1000"
+                        alt="Outdoor wellness and yoga experience"
+                    >
+                    <div class="image-caption">DO / GROUNDING MOVEMENT</div>
+                </div>
+
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1000"
+                        alt="Healthy breakfast bowl"
+                    >
+                    <div class="image-caption">TASTE / DIY SUPERFUEL BAR</div>
+                </div>
+
+                <div class="wide">
+                    <img
+                        src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=1400"
+                        alt="Eco-friendly stationery and lifestyle products"
+                    >
+                    <div class="image-caption">TAKE HOME / EARTHMEAL GOODIES</div>
+                </div>
+
+            </div>
+
+            <div class="three-grid">
+
+                <div class="info-card">
+                    <div class="number">DO</div>
+                    <h3>Grounding Movement</h3>
+                    <p>
+                        A 30-minute barefoot grounding session with
+                        light Pilates and stretching, led by a local
+                        Gen Z wellness creator.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">TASTE</div>
+                    <h3>Build Your Own Bowl</h3>
+                    <p>
+                        An interactive overnight oat bar featuring
+                        Earthmeal Lite Fuel and Superfuel, with
+                        cacao nibs, fresh berries, and chia seeds.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">TAKE HOME</div>
+                    <h3>A Little Something Back</h3>
+                    <p>
+                        An organic cotton tote, Earthmeal sample pack,
+                        plantable seed-paper discount card, stickers,
+                        and a minimalist water bottle.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUSTAINABILITY -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">05 / Sustainability & Partnerships</div>
+                <div class="section-index">04</div>
+            </div>
+
+            <h2 class="section-heading">
+                Make Sustainability Tangible.
+            </h2>
+
+            <p class="section-description">
+                The campaign connects brand values with visible actions,
+                making sustainability part of the attendee experience
+                rather than just a marketing message.
+            </p>
+
+            <div style="height:30px;"></div>
+
+            <div class="three-grid">
+
+                <div class="info-card">
+                    <div class="number">01</div>
+                    <h3>1 Ticket = 1 Tree</h3>
+                    <p>
+                        Partner with One Tree Planted to fund tree planting
+                        for each attendee and sample distributed.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">02</div>
+                    <h3>Zero-Waste Setup</h3>
+                    <p>
+                        Use compostable fiber bowls and utensils,
+                        with no single-use plastics on site.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">03</div>
+                    <h3>Plantable Seed Paper</h3>
+                    <p>
+                        Invitations and discount cards are printed
+                        on seed paper that can grow into wildflowers.
+                    </p>
+                </div>
+
+            </div>
+
+            <div style="height:35px;"></div>
+
+            <p class="section-description">
+                Strategic partners include USC and UCLA student wellness
+                organizations, local environmental nonprofits such as
+                Surfrider Foundation and Heal the Bay, and 2–3 LA-based
+                wellness and lifestyle micro-influencers.
+            </p>
+
+        </section>
+
+
+        <!-- SOCIAL MEDIA -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">06 / Social Media Campaign</div>
+                <div class="section-index">05</div>
+            </div>
+
+            <h2 class="section-heading">
+                One Campaign. Three Moments.
+            </h2>
+
+            <p class="section-description">
+                A three-stage social media strategy across Instagram
+                and TikTok, guiding audiences from awareness to
+                participation and, finally, purchase.
+            </p>
+
+            <div style="height:30px;"></div>
+
+            <div class="timeline">
+
+                <div class="timeline-card">
+                    <div class="date">MAR 25 – APR 21, 2027</div>
+                    <h3>01 / Build the Buzz</h3>
+                    <p>
+                        Ingredient teasers, event announcements,
+                        creator invitations, and countdown Stories
+                        to drive awareness and event RSVPs.
+                    </p>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="date">APR 22, 2027</div>
+                    <h3>02 / Live the Moment</h3>
+                    <p>
+                        Live Instagram Stories, behind-the-scenes
+                        TikTok content, interactive polls, and
+                        user-generated bowl photos and videos.
+                    </p>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="date">APR 23 – MAY 6, 2027</div>
+                    <h3>03 / Keep It Growing</h3>
+                    <p>
+                        Event recap, UGC reposts, verified impact updates,
+                        breakfast inspiration, and a 20% subscription
+                        offer using code EARTH20.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAMPAIGN VISUALS -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">07 / Campaign Applications</div>
+                <div class="section-index">06</div>
+            </div>
+
+            <h2 class="section-heading">
+                From Social Content to Real-World Engagement.
+            </h2>
+
+            <p class="section-description">
+                The campaign uses short-form content, interactive
+                Stories, and a user-generated content challenge
+                to encourage participation and product discovery.
+            </p>
+
+            <div style="height:30px;"></div>
+
+            <div class="image-grid">
+
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1000"
+                        alt="Fresh plant-based food ingredients"
+                    >
+                    <div class="image-caption">01 / INGREDIENT TEASER</div>
+                </div>
+
+                <div>
+                    <img
+                        src="https://images.unsplash.com/photo-1494390248081-4e521a5940db?w=1000"
+                        alt="Healthy breakfast and lifestyle"
+                    >
+                    <div class="image-caption">02 / EVENT ANNOUNCEMENT</div>
+                </div>
+
+                <div class="wide">
+                    <img
+                        src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1400"
+                        alt="Colorful healthy breakfast bowl"
+                    >
+                    <div class="image-caption">03 / SHARE YOUR BOWL & CLAIM YOUR REWARD</div>
+                </div>
+
+            </div>
+
+            <div class="idea-panel">
+                <div class="small-label">CAMPAIGN HASHTAG</div>
+                <h2>#GrabSomeEarth</h2>
+                <p>
+                    Share your bowl, tag @earthmeal_organics,
+                    and turn a first bite into a shared experience.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- CONVERSION -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">08 / Conversion Strategy</div>
+                <div class="section-index">07</div>
+            </div>
+
+            <h2 class="section-heading">
+                Turn Engagement into Action.
+            </h2>
+
+            <div class="three-grid">
+
+                <div class="info-card">
+                    <div class="number">01 / ON-SITE</div>
+                    <h3>Instant QR Discount</h3>
+                    <p>
+                        QR codes on DIY bowl picks unlock 20% off
+                        and a free gift with DTC subscriptions.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">02 / SOCIAL</div>
+                    <h3>Post to Win</h3>
+                    <p>
+                        Attendees share a bowl photo or Reel using
+                        #GrabSomeEarth and tag the brand to claim
+                        a free Superfuel 5-pack.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">03 / FOLLOW-UP</div>
+                    <h3>EARTH20 Offer</h3>
+                    <p>
+                        A 20% discount on the first subscription order,
+                        valid through May 6, 2027, connects the event
+                        to a measurable purchase action.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BUDGET -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">09 / Budget Allocation</div>
+                <div class="section-index">08</div>
+            </div>
+
+            <h2 class="section-heading">
+                A Focused $5,000 Campaign Budget.
+            </h2>
+
+            <div class="budget-row header">
+                <div>Category</div>
+                <div>Budget</div>
+                <div>Share</div>
+            </div>
+
+            <div class="budget-row">
+                <div>Venue & On-site Setup</div>
+                <div>$1,800</div>
+                <div>36%</div>
+            </div>
+
+            <div class="budget-row">
+                <div>Influencer Marketing</div>
+                <div>$1,200</div>
+                <div>24%</div>
+            </div>
+
+            <div class="budget-row">
+                <div>Merchandise & Materials</div>
+                <div>$1,000</div>
+                <div>20%</div>
+            </div>
+
+            <div class="budget-row">
+                <div>Sustainability & Non-profit</div>
+                <div>$500</div>
+                <div>10%</div>
+            </div>
+
+            <div class="budget-row">
+                <div>Paid Media & Contingency</div>
+                <div>$500</div>
+                <div>10%</div>
+            </div>
+
+            <div class="budget-total">
+                <span>Total</span>
+                <span>$5,000</span>
+            </div>
+
+        </section>
+
+
+        <!-- KPIS -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">10 / KPIs & Expected Impact</div>
+                <div class="section-index">09</div>
+            </div>
+
+            <h2 class="section-heading">
+                Measuring What Matters.
+            </h2>
+
+            <p class="section-description">
+                Proposed campaign targets designed to measure
+                event participation, product trial, social engagement,
+                and subscription conversion.
+            </p>
+
+            <div style="height:30px;"></div>
+
+            <div class="kpi-grid">
+
+                <div class="kpi">
+                    <strong>150–200</strong>
+                    <span>Target event attendees</span>
+                </div>
+
+                <div class="kpi">
+                    <strong>200+</strong>
+                    <span>DIY oat bowls and 150+ take-home samples</span>
+                </div>
+
+                <div class="kpi">
+                    <strong>100+</strong>
+                    <span>Tagged UGC posts</span>
+                </div>
+
+                <div class="kpi">
+                    <strong>150K+</strong>
+                    <span>Target total social impressions</span>
+                </div>
+
+                <div class="kpi">
+                    <strong>15–20%</strong>
+                    <span>Target on-site and post-event DTC subscription conversion</span>
+                </div>
+
+                <div class="kpi">
+                    <strong>1 = 1</strong>
+                    <span>Tree-planting commitment per attendee and sample distributed</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RISK MANAGEMENT -->
+        <section class="project-section">
+
+            <div class="section-top">
+                <div class="section-label">11 / Risk Management</div>
+                <div class="section-index">10</div>
+            </div>
+
+            <h2 class="section-heading">
+                Prepared for Different Scenarios.
+            </h2>
+
+            <div class="three-grid">
+
+                <div class="info-card">
+                    <div class="number">01 / WEATHER</div>
+                    <h3>Venue Backup</h3>
+                    <p>
+                        Secure an adjacent covered pavilion or
+                        semi-indoor greenhouse space as an alternative
+                        in case of rain.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">02 / OPERATIONS</div>
+                    <h3>Flexible Experience</h3>
+                    <p>
+                        Move the outdoor Pilates session indoors
+                        and adapt it into a sound bath or guided
+                        meditation if needed.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="number">03 / DISTRIBUTION</div>
+                    <h3>Campus Drops</h3>
+                    <p>
+                        If attendance is lower than expected,
+                        distribute remaining sample packs and
+                        seed-paper discount cards through campus
+                        partners and online giveaways.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <span>EARTHMEAL — EARTH TO BOWL</span>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>

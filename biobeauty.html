@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="BioBeyond Pop-Up: a BiotechBeauty student community activation proposal connecting discovery, trial, continued use, and sharing.">
+<title>BiotechBeauty — Yue Hu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Hastegi;src:url('fonts/Hastegi.otf') format('opentype'),url('Hastegi.ttf') format('truetype');font-weight:400;font-display:swap}
+:root{--ink:#48213e;--muted:#552849;--accent:#60204b;--paper:#fff6fc;--lime:#e2f3b3;--line:rgba(104,48,91,.3);--panel:rgba(255,249,253,.42)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{min-height:100vh;background:linear-gradient(135deg,#fbe6f5 0%,#f4b9e2 45%,#df8acb 100%);color:var(--ink);font-family:Hastegi,Arial,sans-serif;font-size:19px;font-weight:600;line-height:1.8}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.top-bar{position:fixed;top:25px;right:40px;z-index:10;display:flex;gap:22px;background:rgba(251,230,245,.95);padding:5px 12px}
+.top-bar a{font-size:18px;letter-spacing:1px;text-decoration:none}
+.top-bar a:hover,.nav-group a:hover{opacity:.65}
+.container{display:grid;grid-template-columns:230px minmax(0,1fr);gap:65px;max-width:1500px;margin:auto;padding:100px 55px 80px}
+.sidebar{position:sticky;top:100px;max-height:calc(100vh - 120px);align-self:start;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#a25b92 transparent;padding-top:5px}
+.logo{font-family:'Imperial Script',cursive;font-size:58px;line-height:1.3;font-weight:500;margin-bottom:60px}
+.nav-group{margin-bottom:32px}
+.nav-group h2{font-size:16px;letter-spacing:2px;text-transform:uppercase;font-weight:600;margin-bottom:13px;color:var(--muted)}
+.nav-group a{display:block;font-size:18px;line-height:1.9;font-weight:600;text-decoration:none;overflow-wrap:break-word;transition:opacity .3s}
+.nav-group a.active{text-decoration:underline;text-underline-offset:4px;color:var(--accent)}
+.content{min-width:0}
+.project-header{padding-bottom:35px}
+.eyebrow,.small-label,.section-label,.section-index{font-size:16px;line-height:1.6;font-weight:600;letter-spacing:2px;text-transform:uppercase}
+.eyebrow{color:var(--accent);margin-bottom:20px}
+h1{font-size:clamp(48px,6.6vw,90px);font-weight:400;line-height:1;letter-spacing:-3px;margin-bottom:22px}
+.subtitle{font-size:20px;letter-spacing:1px;line-height:1.6}
+p{font-size:19px;font-weight:600;line-height:1.8}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--panel);margin-bottom:14px}
+.hero-copy{padding:42px 34px;align-self:center}
+.hero .small-label{color:var(--accent);font-size:14px;margin-bottom:22px}
+.hero h2{font-size:clamp(36px,4.4vw,62px);font-weight:400;line-height:1.07;letter-spacing:-1px;margin-bottom:25px}
+.hero p{max-width:420px}
+.hero>img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.hero-caption,figcaption,.fine-print{font-size:14px;line-height:1.75;font-weight:600;color:var(--muted)}
+.hero-caption{margin-bottom:40px}
+figcaption{margin-top:12px;letter-spacing:.5px}
+.project-meta{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:25px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:25px}
+.project-meta dt{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.project-meta dd{font-size:18px;line-height:1.6}
+.jump-nav{display:flex;flex-wrap:wrap;gap:12px 25px;padding:10px 0 0;margin-bottom:70px}
+.jump-nav a{font-size:16px;text-decoration:none;border-bottom:1px solid var(--line)}
+.project-section{margin-bottom:85px;scroll-margin-top:80px}
+.section-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-bottom:15px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.section-label{color:var(--muted)}
+.section-index{flex-shrink:0;color:var(--accent)}
+.section-heading{font-size:clamp(30px,3.4vw,42px);line-height:1.2;font-weight:400;letter-spacing:-.5px;margin-bottom:22px}
+.lead{max-width:850px;margin-bottom:30px}
+.insight-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+.insight-quote{font-size:clamp(30px,3.6vw,46px);font-weight:400;line-height:1.2;letter-spacing:-.5px}
+.insight-aside{padding-top:18px;border-top:1px solid var(--line)}
+.insight-aside .small-label{color:var(--accent);margin-bottom:12px}
+.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.product-card{min-width:0}
+.product-card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.product-card h3{font-size:21px;font-weight:600;line-height:1.4;margin-top:16px;margin-bottom:5px}
+.product-card p{font-size:17px;line-height:1.65}
+.product-note{margin-top:20px}
+.concept-panel{background:var(--panel);padding:50px 40px;text-align:center;border:1px solid rgba(255,255,255,.5)}
+.concept-panel .small-label{color:var(--accent);margin-bottom:20px}
+.concept-panel h2{font-size:clamp(40px,5vw,68px);line-height:1.05;font-weight:400;letter-spacing:-1.5px;margin-bottom:24px}
+.concept-panel p{max-width:680px;margin:auto}
+.loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;gap:18px;margin-top:25px}
+.loop li{border-top:1px solid var(--line);padding-top:18px;min-width:0}
+.loop span{display:block;font-size:14px;letter-spacing:2px;color:var(--accent);margin-bottom:12px}
+.loop h3{font-size:23px;line-height:1.3;font-weight:600;margin-bottom:8px}
+.loop p{font-size:18px;line-height:1.7}
+.photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:30px}
+.photo-pair figure{min-width:0}
+.photo-pair img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 35%}
+.experience-plan{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}
+.experience-plan article{padding:25px;background:var(--panel);border:1px solid var(--line);min-width:0}
+.experience-plan article.live{background:var(--lime)}
+.experience-plan .small-label{font-size:14px;color:var(--accent);margin-bottom:16px}
+.experience-plan h3{font-size:24px;font-weight:600;line-height:1.3;margin-bottom:12px}
+.experience-plan p{font-size:18px;line-height:1.75}
+.experience-note{padding:18px 24px;border-left:3px solid #83a835;background:rgba(226,243,179,.45);font-size:18px;line-height:1.75}
+.creator-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.creator-card{padding-top:20px;border-top:1px solid var(--line)}
+.creator-card .small-label{font-size:14px;color:var(--accent);margin-bottom:14px}
+.creator-card h3{font-size:25px;font-weight:600;line-height:1.3;margin-bottom:14px}
+.creator-card p+p{margin-top:16px}
+.creator-name{display:inline-block;background:rgba(255,246,252,.65);padding:7px 12px;margin-top:20px;font-size:16px}
+.proposal-note{font-size:15px;line-height:1.8;margin-top:20px;color:var(--muted)}
+.phase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.phase-card{background:var(--panel);padding:25px;min-width:0}
+.phase-card .small-label{font-size:14px;color:var(--accent);margin-bottom:22px}
+.phase-card h3{font-size:25px;font-weight:600;line-height:1.3;margin-bottom:14px}
+.phase-card p{font-size:18px;line-height:1.75}
+.phase-card .cta{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:18px;line-height:1.6}
+.phase-card .cta span{display:block;font-size:14px;letter-spacing:2px;color:var(--accent);margin-bottom:6px}
+.community-strip{display:grid;grid-template-columns:.6fr 1.4fr;gap:30px;padding:30px;background:rgba(226,243,179,.6);margin-top:25px;align-items:center}
+.community-strip strong{font-size:clamp(52px,6vw,76px);font-weight:400;line-height:1;display:block;margin-bottom:10px}
+.community-strip .small-label{font-size:14px;letter-spacing:1px}
+.community-strip h3{font-size:25px;font-weight:600;line-height:1.3;margin-bottom:12px}
+.metric-row{display:grid;grid-template-columns:.7fr 1.4fr 1fr;gap:22px;border-top:1px solid var(--line);padding:22px 0;align-items:baseline}
+.metric-row>span{font-size:16px;letter-spacing:1px;color:var(--accent)}
+.metric-row h3{font-size:22px;font-weight:600;line-height:1.4;margin-bottom:10px}
+.metric-row p{font-size:18px;line-height:1.75}
+.metric-row .measure-question{font-size:19px;font-weight:600;line-height:1.6}
+.closing{padding:35px;background:var(--panel);margin:55px 0}
+.closing p{font-size:clamp(28px,3.3vw,42px);font-weight:400;line-height:1.2}
+.credits{padding-top:25px;border-top:1px solid var(--line)}
+.credits h2{font-size:16px;letter-spacing:2px;font-weight:600;text-transform:uppercase;margin-bottom:15px;color:var(--muted)}
+.credits p{font-size:16px;line-height:1.8;margin-top:10px}
+.footer{display:flex;justify-content:space-between;gap:20px;padding-top:25px;margin-top:55px;border-top:1px solid var(--line);font-size:15px;line-height:1.7;letter-spacing:1px}
+@media(max-width:1150px) and (min-width:901px){.product-grid{grid-template-columns:1fr 1fr}.phase-grid{grid-template-columns:1fr}.hero{grid-template-columns:1fr 1fr}.hero-copy{padding:25px}.hero h2{font-size:38px}.hero p{font-size:18px}.loop{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.container{grid-template-columns:1fr;gap:35px;padding:100px 30px 60px}.sidebar{position:relative;top:auto;max-height:none;overflow:visible}.logo{margin-bottom:0}.nav-group{display:none}}
+@media(max-width:600px){.container{padding:85px 20px 40px}.top-bar{top:18px;right:20px}h1{font-size:clamp(40px,10.5vw,60px);letter-spacing:-2px}.hero,.project-meta,.insight-grid,.photo-pair,.experience-plan,.creator-grid,.phase-grid,.community-strip{grid-template-columns:1fr}.hero-copy{padding:32px 25px}.hero h2{font-size:46px}.hero>img{max-height:480px;object-fit:contain}.project-meta{gap:18px}.jump-nav{margin-bottom:50px;gap:12px 20px}.product-grid,.loop{grid-template-columns:1fr 1fr;gap:22px 14px}.product-card h3{font-size:19px}.product-card p{font-size:16px}.concept-panel{padding:35px 22px}.loop h3{font-size:21px}.loop p{font-size:17px}.community-strip{padding:25px;gap:22px}.metric-row{grid-template-columns:1fr;gap:10px}.metric-row>span{margin-bottom:5px}.closing{padding:28px 24px}.footer{flex-direction:column;gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top-bar"><a href="index.html">HOME</a><a href="about.html">ABOUT</a></div>
+<div class="container"><aside class="sidebar">
+        <div class="logo">Yue Hu</div>
+        <nav class="nav-group project-list" aria-label="Graphic Design">
+            <h2>Graphic Design</h2>
+            <a href="manifesto.html" class="project1">Manifesto - 原创</a>
+            <a href="skymap.html" class="project2">Skymap - The Universe on the Go Board</a>
+            <a href="home.html" class="project3">Book Design - Home</a>
+            <a href="bikesharing.html" class="project4">Social Compaign - Hello Travel Bike-sharing</a>
+            <a href="collection.html" class="project5">Book Design - 50 Ways In</a>
+            <a href="paperskyline.html" class="project6">Identity Design - Paper Skyline</a>
+            <a href="woundkiss.html" class="project7">Brochure Design - Wound Kiss</a>
+            <a href="talktome.html" class="project8">Poster Design - Talk to Me</a>
+            <a href="thesis.html" class="project9">Parsons Thesis - Folded Narratives: A Wearable Autobiography</a>
+        </nav>
+        <nav class="nav-group project-list" aria-label="Marketing Projects">
+            <h2>Marketing Projects</h2>
+            <a href="archer.html" class="project10">- Archer Aviation</a>
+            <a href="lenova.html" class="project11">- Lenovo Yoga</a>
+            <a href="biobeauty.html" class="project12 active" aria-current="page">- Biobeauty</a>
+            <a href="earthmeal.html" class="project13">- Earthmeal</a>
+        </nav>
+    </aside><main class="content">
+<header class="project-header"><div class="eyebrow">Community Activation / Group Project</div><h1>BiotechBeauty</h1><p class="subtitle">BioBeyond Pop-Up — From First Try to Lasting Community</p></header>
+<div class="hero"><div class="hero-copy"><div class="small-label">BIOBEYOND / CAMPAIGN PROPOSAL</div><h2>Beyond the<br>first impression.</h2><p>A beauty experience that connects product discovery, hands-on education, and honest stories after the event.</p></div><img src="images/biobeauty/product-collection.png" width="1122" height="1402" alt="BiotechBeauty product collection in pink, green, purple, and turquoise packaging from the brand presentation" fetchpriority="high"></div>
+<p class="hero-caption">BRAND PRODUCT IMAGERY FROM THE SUPPLIED PRESENTATION / BIOBEYOND IS A STUDENT ACTIVATION PROPOSAL</p>
+<dl class="project-meta"><div><dt>Audience</dt><dd>Acne-prone &amp; sensitive-skin beauty consumers</dd></div><div><dt>Format</dt><dd>IRL-to-social community activation</dd></div><div><dt>Core Journey</dt><dd>Discover → Try → Keep using → Share</dd></div></dl>
+<nav class="jump-nav" aria-label="On this page"><a href="#insight">Insight</a><a href="#concept">Concept</a><a href="#experience">Experience</a><a href="#journey">Journey</a><a href="#measurement">Measurement</a></nav>
+<section class="project-section" id="insight"><div class="section-top"><div class="section-label">01 / The Consumer Insight</div><div class="section-index">01</div></div>
+<div class="insight-grid"><h2 class="insight-quote">They want to feel good<br>in their makeup.<br>And about their skin.</h2><div class="insight-aside"><div class="small-label">THE BRAND TENSION</div><p>For acne-prone and sensitive-skin consumers, color payoff is only part of the decision. They also want to understand how a product fits into their daily routine.</p><p style="margin-top:18px">The opportunity: turn brand discovery into education, personal trial, and a relationship that continues after checkout.</p></div></div></section>
+<section class="project-section" aria-label="Brand product collection"><div class="section-top"><div class="section-label">The Brand / Product Collection</div></div><h2 class="section-heading">Color brings them in.<br>Understanding gives them a reason to stay.</h2><div class="product-grid"><article class="product-card"><img src="images/biobeauty/biomeblush.png" width="1638" height="2048" alt="BiomeBlush® product image reproduced from the brand deck" loading="lazy"><h3>BiomeBlush®</h3><p>Cheeks &amp; lips</p></article><article class="product-card"><img src="images/biobeauty/biomebronze.png" width="1638" height="2048" alt="BiomeBronze® product image reproduced from the brand deck" loading="lazy"><h3>BiomeBronze®</h3><p>Contour &amp; bronzer</p></article><article class="product-card"><img src="images/biobeauty/biomebeam.png" width="1638" height="2048" alt="BiomeBeam® product image reproduced from the brand deck" loading="lazy"><h3>BiomeBeam®</h3><p>Cream highlighter</p></article><article class="product-card"><img src="images/biobeauty/biomebounce.png" width="1639" height="2048" alt="BiomeBounce® product image reproduced from the brand deck" loading="lazy"><h3>BiomeBounce®</h3><p>Moisturizer &amp; primer</p></article></div><p class="fine-print product-note">Product names, roles, and images are reproduced from the supplied brand presentation. This page focuses on the campaign concept rather than independently assessing product efficacy.</p></section><section class="project-section" id="concept"><div class="section-top"><div class="section-label">02 / The Big Idea</div><div class="section-index">02</div></div>
+<div class="concept-panel"><div class="small-label">THE CORE ACTIVATION</div><h2>BioBeyond<br>Pop-Up.</h2><p>Let consumers see the finish, understand the product story, try it for themselves, and keep the conversation going through real-use experiences.</p></div>
+<ol class="loop" aria-label="BioBeyond engagement journey"><li><span>01 / DISCOVER</span><h3>Meet the brand.</h3><p>Creator stories lead to event registration.</p></li><li><span>02 / EXPERIENCE</span><h3>Try it in person.</h3><p>Product education meets live makeup.</p></li><li><span>03 / CONTINUE</span><h3>Make it a routine.</h3><p>Samples extend the experience at home.</p></li><li><span>04 / CONNECT</span><h3>Share honestly.</h3><p>Real-use stories bring people back.</p></li></ol></section>
+<section class="project-section" id="experience"><div class="section-top"><div class="section-label">03 / The Pop-Up Experience</div><div class="section-index">03</div></div>
+<h2 class="section-heading">A place to look closer.<br>And ask better questions.</h2><div class="photo-pair"><figure><img src="images/biobeauty/retail-display.png" width="878" height="1244" alt="Existing BiotechBeauty retail product display shown in the founder presentation" loading="lazy"><figcaption>EXISTING BRAND RETAIL REFERENCE / NOT A BIOBEYOND EVENT</figcaption></figure><figure><img src="images/biobeauty/makeup-experience.png" width="1536" height="2048" alt="Existing in-person makeup application reference shown in the founder presentation" loading="lazy"><figcaption>EXISTING BRAND EDUCATION REFERENCE / NOT A BIOBEYOND EVENT</figcaption></figure></div>
+<div class="experience-plan" aria-label="Proposed pop-up experience zones">
+ <article><div class="small-label">01 / PRODUCT DISCOVERY</div><h3>See the textures.</h3><p>Product displays and ingredient-inspired visual props introduce the range and its brand story.</p></article>
+ <article class="live"><div class="small-label">02 / LIVE MAKEUP</div><h3>Watch it come together.</h3><p>A professional makeup demonstration and a central screen reveal texture, application, and finish.</p></article>
+ <article><div class="small-label">03 / PERSONAL TRIAL</div><h3>Try your own look.</h3><p>Selected registrants receive a professional makeup experience; visitors explore products and ask questions.</p></article>
+ <article><div class="small-label">04 / TAKE IT BEYOND</div><h3>Continue at home.</h3><p>Samples, product education, and community touchpoints carry the experience into daily life.</p></article>
+</div><p class="experience-note">Visual direction: lively green with brand-pink accents, science-inspired displays, and a polished beauty atmosphere. Displays communicate the brand story, rather than functioning as a clinical setting.</p></section>
+<section class="project-section"><div class="section-top"><div class="section-label">04 / Creator Roles</div><div class="section-index">04</div></div>
+<h2 class="section-heading">Make the artistry visible.<br>Make the product story clear.</h2><div class="creator-grid">
+ <article class="creator-card"><div class="small-label">MAKEUP ARTISTRY</div><h3>The look, explained.</h3><p>A professional artist demonstrates application, texture, and natural-looking results while visitors follow each step.</p><span class="creator-name">Proposed reference: Nina Park</span></article>
+ <article class="creator-card"><div class="small-label">PRODUCT EDUCATION</div><h3>The questions, welcomed.</h3><p>A skincare-focused creator translates brand-provided product information into approachable explanations and discussion.</p><span class="creator-name">Proposed reference: @elevenesthetician</span></article>
+</div><p class="proposal-note">These names appear as suggested collaborators in the student proposal. Participation and partnerships are not confirmed.</p></section>
+<section class="project-section" id="journey"><div class="section-top"><div class="section-label">05 / The Channel Journey</div><div class="section-index">05</div></div>
+<h2 class="section-heading">The pop-up is a moment.<br>The relationship keeps moving.</h2><div class="phase-grid">
+ <article class="phase-card"><div class="small-label">7–14 DAYS BEFORE</div><h3>Create curiosity.</h3><p>TikTok invitations, creator product diaries, and tracked registration links introduce the experience.</p><div class="cta"><span>CTA</span>Sign up for BioBeyond and enter the makeup-experience selection.</div></article>
+ <article class="phase-card"><div class="small-label">EVENT DAY</div><h3>Turn attention into trial.</h3><p>Product education, live application, personal trial, and sampling make the brand tangible.</p><div class="cta"><span>CTA</span>Explore, ask questions, and try the products.</div></article>
+ <article class="phase-card"><div class="small-label">7–14 DAYS AFTER</div><h3>Turn trial into conversation.</h3><p>Creator recaps and selected consumer diaries extend the event into the brand’s online community.</p><div class="cta"><span>CTA</span>Share your real-use experience and keep the conversation going.</div></article>
+</div><div class="community-strip"><div><strong>10</strong><div class="small-label">PROPOSED CONSUMER<br>EXPERIENCE CONTRIBUTORS</div></div><div><h3>Build a feedback loop.</h3><p>Invite ten selected attendees to continue using gifted products and share honest experiences. Their stories support community learning, rather than serving as clinical evidence.</p></div></div></section>
+<section class="project-section" id="measurement"><div class="section-top"><div class="section-label">06 / Success Metrics</div><div class="section-index">06</div></div>
+<h2 class="section-heading">Beyond footfall.<br>Look for people coming back.</h2><p class="lead">Measure the move from awareness to participation, then follow the relationship after the pop-up.</p>
+<div class="metric-row"><span>BEFORE</span><div><h3>Awareness &amp; Intent</h3><p>Content reach, video views, registrations, and makeup-experience selection entries.</p></div><p class="measure-question">Did discovery turn into a clear next step?</p></div>
+<div class="metric-row"><span>DURING</span><div><h3>Trial &amp; Participation</h3><p>Attendance, product trials, professional makeup sessions, and onsite purchases.</p></div><p class="measure-question">Did people engage with the products?</p></div>
+<div class="metric-row"><span>AFTER</span><div><h3>Community &amp; Return</h3><p>Consumer posts, community participation, creator follow-up, and repeat purchase where measurable.</p></div><p class="measure-question">Did the relationship continue?</p></div>
+<p class="fine-print" style="margin-top:18px">Proposed measurement areas, not reported campaign results. Gifted-product contributions should be identified transparently.</p></section>
+<div class="closing"><p>Attention starts the conversation.<br>Experience gives it somewhere to go.</p></div>
+<footer class="footer"><span>BIOTECHBEAUTY / BIOBEYOND POP-UP</span></footer>
+</main>
+</div>
+</body>
+</html>

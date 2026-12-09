@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Archer Aviation integrated strategic marketing proposal: building awareness, understanding, trust, and future consideration in Los Angeles.">
+<title>Archer Aviation — Yue Hu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap" rel="stylesheet">
+<style>
+
+@font-face{font-family:Hastegi;src:url('fonts/Hastegi.otf') format('opentype'),url('Hastegi.ttf') format('truetype');font-weight:400;font-display:swap}
+:root{--ink:#eaf0f6;--muted:#bdcddd;--cyan:#21c5ff;--line:rgba(174,212,238,.28);--panel:rgba(128,184,222,.09);--navy:#031322}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:75px}
+body{background:radial-gradient(ellipse at 95% 7%,rgba(0,131,202,.16),transparent 34%),linear-gradient(145deg,#031322 0%,#0a2237 47%,#152533 100%);color:var(--ink);font-family:Hastegi,Arial,sans-serif;font-size:19px;font-weight:600;line-height:1.75;min-height:100vh}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:5px}
+.top-bar{position:fixed;top:25px;right:40px;display:flex;gap:22px;z-index:20;padding:5px 12px;background:rgba(3,19,34,.88)}
+.top-bar a{font-size:18px;letter-spacing:1px;text-decoration:none}
+.top-bar a:hover,.nav-group a:hover{opacity:.7}
+.container{display:grid;grid-template-columns:230px minmax(0,1fr);gap:65px;max-width:1500px;margin:auto;padding:100px 55px 80px}
+.sidebar{position:sticky;top:100px;align-self:start;max-height:calc(100vh - 120px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#387193 transparent;padding-top:5px}
+.logo{font-family:'Imperial Script',cursive;font-size:58px;font-weight:500;line-height:1.3;margin-bottom:60px}
+.nav-group{margin-bottom:32px}
+.nav-group h2{font-size:16px;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:13px;color:var(--muted)}
+.nav-group a{display:block;font-size:18px;font-weight:600;line-height:1.9;text-decoration:none;overflow-wrap:break-word;transition:opacity .3s}
+.nav-group a.active{text-decoration:underline;text-underline-offset:4px;color:var(--cyan)}
+.content{min-width:0}
+.project-header{padding-bottom:34px}
+.eyebrow,.section-label,.section-index,.small-label{font-size:16px;line-height:1.6;letter-spacing:2px;text-transform:uppercase;font-weight:600}
+.eyebrow{color:var(--cyan);margin-bottom:20px}
+h1{font-size:clamp(48px,6.6vw,90px);font-weight:400;line-height:1;letter-spacing:-3px;margin-bottom:22px}
+.subtitle{font-size:21px;line-height:1.6;max-width:780px}
+.hero{margin-bottom:45px}
+.hero-picture{position:relative;background:#0a1c2d}
+.hero-picture>img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.hero-tag{position:absolute;bottom:20px;left:22px;background:rgba(3,19,34,.84);padding:8px 13px;font-size:14px;letter-spacing:2px}
+figcaption,.fine-print{font-size:14px;line-height:1.75;color:var(--muted);font-weight:600}
+figcaption{margin-top:11px;letter-spacing:.5px}
+.project-meta{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:25px;padding:24px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:25px}
+.project-meta dt{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--cyan);margin-bottom:8px}
+.project-meta dd{font-size:18px;line-height:1.6}
+.jump-nav{display:flex;gap:10px 25px;flex-wrap:wrap;padding:14px 0 0;margin-bottom:65px}
+.jump-nav a{font-size:16px;text-decoration:none;border-bottom:1px solid var(--line)}
+.jump-nav a:hover{color:var(--cyan)}
+.project-section{margin-bottom:85px;scroll-margin-top:80px}
+.section-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding-bottom:15px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.section-label{color:var(--muted)}
+.section-index{color:var(--cyan);flex-shrink:0}
+h2.section-heading{font-size:clamp(30px,3.4vw,43px);font-weight:400;line-height:1.18;letter-spacing:-.7px;margin-bottom:22px;max-width:850px}
+p{font-size:19px;font-weight:600;line-height:1.8}
+.lead{max-width:850px;margin-bottom:30px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.split img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:cover}
+.split .small-label{color:var(--cyan);margin-bottom:16px}
+.editorial-quote{font-size:clamp(28px,3vw,40px);font-weight:400;line-height:1.25;margin-bottom:22px}
+.mini-list{list-style:none;display:grid;gap:12px}
+.mini-list li{padding-left:20px;position:relative;font-size:19px;line-height:1.65}
+.mini-list li::before{content:'';position:absolute;left:0;top:.7em;width:5px;height:5px;background:var(--cyan)}
+.position-line{margin-top:30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.position-line>div{border-top:1px solid var(--line);padding-top:15px}
+.position-line h3,.audience-card h3{font-size:22px;line-height:1.35;font-weight:600;margin-bottom:12px}
+.position-line p{font-size:18px;line-height:1.7}
+.audience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.audience-card{padding:25px;background:var(--panel);border-top:2px solid #2479a3;min-width:0}
+.audience-card .small-label{color:var(--cyan);margin-bottom:20px}
+.audience-card p+p{margin-top:18px}
+.audience-card p{font-size:18px;line-height:1.75}
+.need-label{display:block;color:var(--cyan);font-size:14px;letter-spacing:1px;text-transform:uppercase;margin-bottom:5px}
+.strategy-banner{padding:40px;background:linear-gradient(115deg,rgba(0,162,223,.15),rgba(13,43,67,.45));border:1px solid var(--line);margin-bottom:25px}
+.strategy-banner .small-label{color:var(--cyan);margin-bottom:16px}
+.strategy-banner h2{font-size:clamp(34px,4vw,54px);font-weight:400;line-height:1.15;letter-spacing:-1px}
+.funnel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;gap:15px;margin-bottom:30px}
+.funnel li{padding:22px 18px;background:var(--panel);border-bottom:2px solid #27799f;min-width:0}
+.funnel span{display:block;font-size:14px;color:var(--cyan);letter-spacing:2px;margin-bottom:15px}
+.funnel h3{font-size:21px;font-weight:600;line-height:1.3;margin-bottom:10px;overflow-wrap:break-word}
+.funnel p{font-size:18px;line-height:1.6}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pillars a{display:block;text-decoration:none;border-top:1px solid var(--line);padding-top:18px}
+.pillars h3{font-size:22px;font-weight:600;margin-bottom:8px;line-height:1.35}
+.pillars p{font-size:18px;line-height:1.7}
+.pillars a:hover h3{color:var(--cyan)}
+.hub-grid{list-style:none;display:grid;grid-template-columns:1fr 1fr;border-left:1px solid var(--line);border-top:1px solid var(--line);margin-top:30px}
+.hub-grid li{padding:27px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hub-grid span{display:block;font-size:16px;color:var(--cyan);letter-spacing:2px;margin-bottom:16px}
+.hub-grid h3{font-size:24px;line-height:1.3;font-weight:600;margin-bottom:12px}
+.link-strip{margin-top:20px;padding:18px 24px;background:rgba(0,171,224,.1);color:#ade8ff;font-size:18px;line-height:1.6}
+.video-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:start}
+.video-still{position:relative}
+.video-still img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.still-title{background:rgba(3,19,34,.88);position:absolute;left:18px;bottom:18px;padding:12px 16px;font-size:22px;line-height:1.3}
+.still-title span{display:block;color:var(--cyan);font-size:14px;letter-spacing:2px;margin-bottom:5px}
+.video-outline{list-style:none;counter-reset:episode}
+.video-outline li{padding:18px 0;border-top:1px solid var(--line)}
+.video-outline li:first-child{padding-top:0;border-top:0}
+.video-outline h3{font-size:22px;line-height:1.35;font-weight:600;margin-bottom:8px}
+.video-outline p{font-size:18px;line-height:1.7}
+.platforms{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+.platforms span{border:1px solid var(--line);padding:7px 13px;font-size:16px}
+.simulator{padding:32px;border:1px solid rgba(80,178,225,.48);background:linear-gradient(130deg,#061b2d,#10364e);margin-top:25px}
+.simulator-top{display:flex;justify-content:space-between;gap:16px;align-items:start;margin-bottom:26px}
+.simulator-top h3{font-size:28px;font-weight:400;line-height:1.3}
+.concept-badge{border:1px solid var(--line);padding:5px 10px;font-size:14px;line-height:1.5;color:#aae6ff}
+.trip-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.trip-tabs button{font:inherit;font-size:17px;line-height:1.5;color:var(--ink);padding:10px 17px;background:transparent;border:1px solid var(--line);cursor:pointer}
+.trip-tabs button[aria-selected=true]{background:var(--cyan);color:#031322;border-color:var(--cyan)}
+.trip-tabs button:hover{border-color:var(--cyan)}
+.trip-panel[hidden]{display:none}
+.trip-panel h4{font-size:clamp(24px,3vw,34px);font-weight:400;line-height:1.3;margin-bottom:12px}
+.route-drawing{width:100%;height:auto;display:block;margin:25px 0 10px;max-height:160px}
+.route-steps{list-style:none;counter-reset:steps;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:20px 0}
+.route-steps li{font-size:17px;line-height:1.6;min-width:0}
+.route-steps li::before{counter-increment:steps;content:'0' counter(steps);display:block;font-size:14px;letter-spacing:2px;color:var(--cyan);margin-bottom:8px}
+.route-steps strong{display:block;font-weight:700;font-size:18px}
+.prototype-note{font-size:15px;line-height:1.75;color:#c5d8e6;border-top:1px solid var(--line);padding-top:18px;margin-top:25px}
+.activation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}
+.activation-grid article{border-top:1px solid var(--line);padding-top:18px}
+.activation-grid .small-label{color:var(--cyan);margin-bottom:14px}
+.activation-grid h3{font-size:24px;font-weight:600;line-height:1.3;margin-bottom:12px}
+.wide-image{margin:30px 0}
+.wide-image img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;display:block}
+.roadmap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;list-style:none;margin:30px 0 45px}
+.roadmap li{border-top:2px solid #2688b6;padding-top:18px}
+.roadmap .small-label{font-size:14px;color:var(--cyan);margin-bottom:14px}
+.roadmap h3{font-size:22px;font-weight:600;line-height:1.3;margin-bottom:12px}
+.roadmap p{font-size:18px;line-height:1.7}
+.delivery-budget{display:grid;grid-template-columns:.9fr 1.4fr;gap:40px}
+.pilot-panel{padding:27px;background:var(--panel);align-self:start}
+.pilot-panel .small-label{color:var(--cyan);margin-bottom:20px}
+.pilot-panel strong{display:block;font-size:clamp(42px,4.5vw,62px);font-weight:400;line-height:1;color:var(--cyan);margin-bottom:12px}
+.pilot-panel p+p{margin-top:18px}
+.budget-table{border-collapse:collapse;width:100%;font-size:18px;line-height:1.6}
+.budget-table caption{text-align:left;font-size:16px;letter-spacing:2px;text-transform:uppercase;padding-bottom:16px;color:var(--muted)}
+.budget-table th,.budget-table td{font-weight:600;padding:13px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.budget-table th{width:66%;padding-right:18px}
+.budget-table td{color:var(--cyan);text-align:right}
+.budget-bar{display:block;height:3px;background:rgba(66,168,221,.16);margin-top:9px}
+.budget-bar span{display:block;height:100%;background:var(--cyan)}
+.target-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:30px 0}
+.target{padding:22px 18px;background:var(--panel);border-top:1px solid #2a7ca6}
+.target strong{font-size:clamp(34px,4vw,49px);font-weight:400;line-height:1.1;letter-spacing:-1px;color:var(--cyan);display:block;margin-bottom:14px;white-space:nowrap}
+.target h3{font-size:20px;line-height:1.4;font-weight:600;margin-bottom:8px}
+.target p{font-size:17px;line-height:1.65}
+.evaluation-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:32px 0}
+.evaluation-grid h3{font-size:23px;font-weight:600;line-height:1.3;margin-bottom:14px}
+.measure-path{padding:20px 25px;border:1px solid var(--line);font-size:19px;line-height:1.9}
+.measure-path span{color:var(--cyan);margin:0 8px}
+.review-list{margin-top:24px}
+.review-list summary{cursor:pointer;font-size:20px;font-weight:600;line-height:1.6;padding:18px 0;border-top:1px solid var(--line)}
+.review-list .detail-copy{padding:0 0 22px;font-size:18px;line-height:1.8;max-width:850px}
+.closing{border-left:2px solid var(--cyan);padding:10px 0 10px 28px;margin:0 0 65px}
+.closing p{font-size:clamp(28px,3vw,40px);font-weight:400;line-height:1.25;max-width:850px}
+.credits{border-top:1px solid var(--line);padding-top:25px}
+.credits h2{font-size:16px;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:16px;color:var(--muted)}
+.credits p{font-size:16px;line-height:1.8;margin-top:10px}
+.footer{display:flex;justify-content:space-between;gap:20px;margin-top:55px;padding-top:25px;border-top:1px solid var(--line);font-size:15px;line-height:1.7;letter-spacing:1px}
+@media(max-width:1150px) and (min-width:901px){.audience-grid,.activation-grid{grid-template-columns:1fr}.funnel,.roadmap{grid-template-columns:1fr 1fr}.target-grid{grid-template-columns:1fr 1fr}.delivery-budget{grid-template-columns:1fr}.video-layout{grid-template-columns:1fr}}
+@media(max-width:900px){.container{grid-template-columns:1fr;gap:35px;padding:100px 30px 60px}.sidebar{position:relative;top:auto;max-height:none;overflow:visible}.logo{margin-bottom:0}.nav-group{display:none}}
+@media(max-width:600px){.container{padding:85px 20px 40px}.top-bar{top:18px;right:20px}.logo{font-size:58px}h1{font-size:clamp(44px,12vw,68px);letter-spacing:-2px}.subtitle{font-size:20px}.hero-picture>img{aspect-ratio:4/3}.hero-tag{left:12px;bottom:12px;font-size:12px}.project-meta{grid-template-columns:1fr;gap:18px}.jump-nav{gap:12px 20px;margin-bottom:50px}.split,.position-line,.audience-grid,.pillars,.hub-grid,.video-layout,.activation-grid,.delivery-budget,.evaluation-grid{grid-template-columns:1fr}.strategy-banner{padding:28px 23px}.funnel,.roadmap{grid-template-columns:1fr 1fr;gap:14px}.funnel li{padding:20px 14px}.funnel h3{font-size:20px}.funnel p{font-size:17px}.simulator{padding:23px 18px}.simulator-top{flex-direction:column}.route-steps{grid-template-columns:1fr 1fr}.route-drawing{margin-top:15px}.target-grid{grid-template-columns:1fr 1fr;gap:14px}.target{padding:20px 14px}.target strong{font-size:34px}.target h3{font-size:19px}.target p{font-size:16px}.roadmap h3{font-size:20px}.roadmap p{font-size:17px}.wide-image img{aspect-ratio:4/3}.closing{padding-left:20px}.footer{flex-direction:column;gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top-bar"><a href="index.html">HOME</a><a href="about.html">ABOUT</a></div>
+<div class="container"><aside class="sidebar">
+        <div class="logo">Yue Hu</div>
+        <nav class="nav-group project-list" aria-label="Graphic Design">
+            <h2>Graphic Design</h2>
+            <a href="manifesto.html" class="project1">Manifesto - 原创</a>
+            <a href="skymap.html" class="project2">Skymap - The Universe on the Go Board</a>
+            <a href="home.html" class="project3">Book Design - Home</a>
+            <a href="bikesharing.html" class="project4">Social Compaign - Hello Travel Bike-sharing</a>
+            <a href="collection.html" class="project5">Book Design - 50 Ways In</a>
+            <a href="paperskyline.html" class="project6">Identity Design - Paper Skyline</a>
+            <a href="woundkiss.html" class="project7">Brochure Design - Wound Kiss</a>
+            <a href="talktome.html" class="project8">Poster Design - Talk to Me</a>
+            <a href="thesis.html" class="project9">Parsons Thesis - Folded Narratives: A Wearable Autobiography</a>
+        </nav>
+        <nav class="nav-group project-list" aria-label="Marketing Projects">
+            <h2>Marketing Projects</h2>
+            <a href="archer.html" class="project10 active" aria-current="page">- Archer Aviation</a>
+            <a href="lenova.html" class="project11">- Lenovo Yoga</a>
+            <a href="biobeauty.html" class="project12">- Biobeauty</a>
+            <a href="earthmeal.html" class="project13">- Earthmeal</a>
+        </nav>
+    </aside><main class="content">
+<header class="project-header">
+ <div class="eyebrow">Featured Project / Integrated Strategic Marketing Plan</div>
+ <h1>Archer Aviation</h1>
+ <p class="subtitle">From awareness to future adoption.<br>Making urban air mobility understandable, relevant, and trusted.</p>
+</header>
+<figure class="hero">
+ <div class="hero-picture"><img src="images/archer/midnight-hero.png" width="1294" height="824" alt="Archer Midnight aircraft on the ground at sunset, reproduced from the project presentation" fetchpriority="high"><span class="hero-tag">ARCHER / MIDNIGHT</span></div>
+ <figcaption>Aircraft visual reproduced from the project presentation.</figcaption>
+</figure>
+<dl class="project-meta">
+ <div><dt>Discipline</dt><dd>Integrated marketing strategy</dd></div>
+ <div><dt>Market &amp; Horizon</dt><dd>Los Angeles / LA28 planning</dd></div>
+ <div><dt>Project Focus</dt><dd>Consumer education, trust &amp; future demand</dd></div>
+</dl>
+<nav class="jump-nav" aria-label="On this page"><a href="#opportunity">Opportunity</a><a href="#audience">Audience</a><a href="#strategy">Strategy</a><a href="#experience">Activations</a><a href="#rollout">Rollout</a><a href="#measurement">Measurement</a></nav>
+<section class="project-section" id="opportunity"><div class="section-top"><div class="section-label">01 / The Opportunity</div><div class="section-index">01</div></div>
+<div class="split">
+ <div><div class="small-label">THE STRATEGIC CHALLENGE</div><h2 class="editorial-quote">Before people choose an air taxi,<br>they need to understand the whole trip.</h2><p>The plan positions Archer as a premium, time-saving mobility alternative for Los Angeles. The marketing task is to make the experience tangible—while addressing safety, noise, cost, and ground connections.</p></div>
+ <figure><img src="images/archer/midnight-detail.png" width="960" height="720" alt="Front view of an Archer aircraft at sunset from the project deck" loading="lazy"><figcaption>Product familiarity starts with seeing the aircraft up close.</figcaption></figure>
+</div>
+<div class="position-line">
+ <div><h3>A city with friction</h3><p>Connect the proposal to airport trips, event travel, and cross-city journeys.</p></div>
+ <div><h3>A premium alternative</h3><p>Explain potential time value alongside transfers, price, and convenience.</p></div>
+ <div><h3>A trust-building task</h3><p>Use clear answers and expert access to address questions before adoption.</p></div>
+</div></section>
+<section class="project-section" id="audience"><div class="section-top"><div class="section-label">02 / Audience Segmentation</div><div class="section-index">02</div></div><h2 class="section-heading">Three audiences. Different reasons to care.</h2><div class="audience-grid"><article class="audience-card"><div class="small-label">TIER 01</div><h3>High-Net-Worth Executives &amp; VIPs</h3><p><span class="need-label">What matters</span>Predictable travel, privacy, and productive time.</p><p><span class="need-label">What holds them back</span>Transfer reliability, security checks, and punctuality.</p></article><article class="audience-card"><div class="small-label">TIER 02</div><h3>Tech-Forward Spectators &amp; Event Attendees</h3><p><span class="need-label">What matters</span>A memorable experience and simpler event travel.</p><p><span class="need-label">What holds them back</span>Ticket price, availability, and unfamiliar technology.</p></article><article class="audience-card"><div class="small-label">TIER 03</div><h3>High-Income Suburban Commuters</h3><p><span class="need-label">What matters</span>Reliable travel and less daily commuting stress.</p><p><span class="need-label">What holds them back</span>Recurring cost, neighborhood noise, and operational confidence.</p></article></div></section><section class="project-section" id="strategy"><div class="section-top"><div class="section-label">03 / The Strategic Framework</div><div class="section-index">03</div></div>
+<div class="strategy-banner"><div class="small-label">THE CORE IDEA</div><h2>Make the future familiar.<br>Then make it personally relevant.</h2></div>
+<ol class="funnel" aria-label="Campaign adoption framework">
+ <li><span>01</span><h3>Awareness</h3><p>Know Archer.</p></li>
+ <li><span>02</span><h3>Understanding</h3><p>See how the trip works.</p></li>
+ <li><span>03</span><h3>Trust</h3><p>Get clear, credible answers.</p></li>
+ <li><span>04</span><h3>Consideration</h3><p>Imagine a relevant future trip.</p></li>
+</ol>
+<div class="pillars">
+ <a href="#experience"><h3>Archer Experience Hub ↗</h3><p>Make the journey tangible in person.</p></a>
+ <a href="#inside"><h3>Inside Midnight ↗</h3><p>Answer real questions through content.</p></a>
+ <a href="#future-flight"><h3>My Future Flight ↗</h3><p>Explore a simulated personal journey.</p></a>
+</div></section>
+<section class="project-section" id="experience"><div class="section-top"><div class="section-label">04 / Archer Experience Hub</div><div class="section-index">04</div></div>
+<h2 class="section-heading">A simulated first trip,<br>before the Games.</h2>
+<p class="lead">A proposed ground-based experience that helps visitors see the cabin, understand connections, and ask the questions that matter to them.</p>
+<ol class="hub-grid">
+ <li><span>01 / EXPLORE</span><h3>See the cabin.</h3><p>Use seating layouts and luggage examples to make space tangible. Include a cabin mock-up if available.</p></li>
+ <li><span>02 / FOLLOW</span><h3>Walk the journey.</h3><p>Show the full trip: reaching a vertiport, boarding, flying, and connecting after landing.</p></li>
+ <li><span>03 / ASK</span><h3>Meet the experts.</h3><p>Scheduled engineer or aviation expert Q&amp;A addresses safety, noise, and the pilot’s role.</p></li>
+ <li><span>04 / CONTINUE</span><h3>Find your route.</h3><p>A QR code opens My Future Flight so visitors can explore a relevant scenario on their phone.</p></li>
+</ol>
+<div class="link-strip">Hub questions feed the next Inside Midnight episode, connecting the physical experience to ongoing content.</div>
+</section>
+<section class="project-section" id="inside"><div class="section-top"><div class="section-label">05 / Inside Midnight</div><div class="section-index">05</div></div>
+<h2 class="section-heading">Real questions.<br>Answers that travel further.</h2>
+<div class="video-layout">
+ <figure><div class="video-still"><img src="images/archer/archer-flight.png" width="808" height="464" alt="Archer aircraft in flight shown in supporting imagery from the source presentation" loading="lazy"><div class="still-title"><span>EDITORIAL CONTENT CONCEPT</span>Inside Midnight</div></div><figcaption>Supporting Archer aircraft image from the deck; editorial treatment is a campaign concept.</figcaption></figure>
+ <div><ul class="video-outline">
+  <li><h3>“Who flies Midnight?”</h3><p>Experts explain the pilot’s role and respond to safety questions.</p></li>
+  <li><h3>“Will my bag fit?”</h3><p>Cabin tours turn abstract space into something viewers can picture.</p></li>
+  <li><h3>“What happens after I land?”</h3><p>Local trip stories show ground connections and the full journey.</p></li>
+ </ul><div class="platforms"><span>TikTok / Instagram shorts</span><span>YouTube deep dives</span></div></div>
+</div>
+<div class="link-strip">Each video offers a relevant next step: explore a simulated trip, or register when a Hub event is confirmed.</div>
+</section>
+<section class="project-section" id="future-flight"><div class="section-top"><div class="section-label">06 / My Future Flight</div><div class="section-index">06</div></div>
+<h2 class="section-heading">From curiosity to<br>“Could this work for me?”</h2>
+<p class="lead">A proposed mobile-friendly webpage lets people explore the entire journey without downloading an app. This portfolio preview demonstrates the scenario-selection idea.</p>
+<div class="simulator">
+ <div class="simulator-top"><h3>Explore a future journey</h3><span class="concept-badge">INTERACTIVE CONCEPT PREVIEW</span></div>
+ <div class="trip-tabs" role="tablist" aria-label="Choose a trip scenario">
+  <button id="tab-airport" type="button" role="tab" aria-selected="true" aria-controls="panel-airport" tabindex="0">Airport connection</button>
+  <button id="tab-stadium" type="button" role="tab" aria-selected="false" aria-controls="panel-stadium" tabindex="-1">Stadium trip</button>
+  <button id="tab-commute" type="button" role="tab" aria-selected="false" aria-controls="panel-commute" tabindex="-1">Cross-city commute</button>
+ </div>
+<div class="trip-panel" id="panel-airport" role="tabpanel" aria-labelledby="tab-airport" tabindex="0"><h4>LAX → Downtown Los Angeles</h4><p>Explore how an airport connection could fit into a complete journey.</p><svg class="route-drawing" viewBox="0 0 800 150" aria-hidden="true" focusable="false"><path d="M40 115 L235 115 Q400 -65 565 115 L760 115" fill="none" stroke="#21c5ff" stroke-width="3" stroke-dasharray="7 7"/><path d="M40 115H235 M565 115H760" fill="none" stroke="#a2d9ee" stroke-width="2"/><g fill="#0d2b40" stroke="#21c5ff" stroke-width="3"><circle cx="40" cy="115" r="8"/><circle cx="235" cy="115" r="8"/><circle cx="565" cy="115" r="8"/><circle cx="760" cy="115" r="8"/></g></svg><ol class="route-steps"><li><strong>Start</strong>Airport arrival</li><li><strong>Connect</strong>Ground transfer to a departure vertiport</li><li><strong>Fly</strong>Illustrative air segment</li><li><strong>Arrive</strong>Ground connection to Downtown LA</li></ol></div><div class="trip-panel" id="panel-stadium" role="tabpanel" aria-labelledby="tab-stadium" tabindex="0" hidden><h4>Downtown Los Angeles → SoFi area</h4><p>Explore the connections involved in a future game-day journey.</p><svg class="route-drawing" viewBox="0 0 800 150" aria-hidden="true" focusable="false"><path d="M40 115 L235 115 Q400 -65 565 115 L760 115" fill="none" stroke="#21c5ff" stroke-width="3" stroke-dasharray="7 7"/><path d="M40 115H235 M565 115H760" fill="none" stroke="#a2d9ee" stroke-width="2"/><g fill="#0d2b40" stroke="#21c5ff" stroke-width="3"><circle cx="40" cy="115" r="8"/><circle cx="235" cy="115" r="8"/><circle cx="565" cy="115" r="8"/><circle cx="760" cy="115" r="8"/></g></svg><ol class="route-steps"><li><strong>Start</strong>Leave Downtown LA</li><li><strong>Connect</strong>Reach a departure vertiport</li><li><strong>Fly</strong>Illustrative air segment</li><li><strong>Arrive</strong>Ground connection to the stadium area</li></ol></div><div class="trip-panel" id="panel-commute" role="tabpanel" aria-labelledby="tab-commute" tabindex="0" hidden><h4>Pasadena → Century City</h4><p>Explore a commuter scenario from the audience research.</p><svg class="route-drawing" viewBox="0 0 800 150" aria-hidden="true" focusable="false"><path d="M40 115 L235 115 Q400 -65 565 115 L760 115" fill="none" stroke="#21c5ff" stroke-width="3" stroke-dasharray="7 7"/><path d="M40 115H235 M565 115H760" fill="none" stroke="#a2d9ee" stroke-width="2"/><g fill="#0d2b40" stroke="#21c5ff" stroke-width="3"><circle cx="40" cy="115" r="8"/><circle cx="235" cy="115" r="8"/><circle cx="565" cy="115" r="8"/><circle cx="760" cy="115" r="8"/></g></svg><ol class="route-steps"><li><strong>Start</strong>Leave Pasadena</li><li><strong>Connect</strong>Reach a departure vertiport</li><li><strong>Fly</strong>Illustrative air segment</li><li><strong>Arrive</strong>Ground connection to Century City</li></ol></div><p class="prototype-note">Illustrative scenarios only. The route line is schematic, not a geographic map. No current route, approved vertiport, fare, schedule, or bookable service is implied. The full proposed tool would compare estimated door-to-door travel and offer FAQs, route saves, and opt-in updates.</p>
+</div></section>
+<section class="project-section"><div class="section-top"><div class="section-label">07 / LA28 Activation Ecosystem</div><div class="section-index">07</div></div>
+<h2 class="section-heading">One platform.<br>Three roles in the city.</h2>
+<figure class="wide-image"><img src="images/archer/la-mobility-vision.png" width="960" height="540" alt="Illustrative urban air mobility and venue vision reproduced from the source deck" loading="lazy"><figcaption>Future mobility vision from the deck. Concept imagery does not represent an operational service or a confirmed venue.</figcaption></figure>
+<div class="activation-grid">
+ <article><div class="small-label">01 / LA28</div><h3>Build visibility.</h3><p>Use approved event spaces to introduce the aircraft and direct curiosity into simulated LA journeys.</p></article>
+ <article><div class="small-label">02 / USC</div><h3>Build trust.</h3><p>Meet Midnight sessions connect visitors with engineers, test pilots, and safety experts.</p></article>
+ <article><div class="small-label">03 / SOFI AREA</div><h3>Show travel relevance.</h3><p>Game-day scenarios make the full trip understandable, including ground connections.</p></article>
+</div>
+<div class="link-strip">Olympic attention → understanding and trust → personal travel relevance.</div>
+</section>
+<section class="project-section" id="rollout"><div class="section-top"><div class="section-label">08 / Implementation &amp; Budget</div><div class="section-index">08</div></div>
+<h2 class="section-heading">Pilot first.<br>Learn before scaling.</h2>
+<ol class="roadmap">
+ <li><div class="small-label">LATE 2026</div><h3>Prepare</h3><p>Review materials and prototype My Future Flight.</p></li>
+ <li><div class="small-label">2027</div><h3>Pilot at USC</h3><p>Recruit across the three tiers and test understanding.</p></li>
+ <li><div class="small-label">H2 2027–PRE-LA28</div><h3>Refine &amp; rehearse</h3><p>Confirm venues, costs, staffing, and delivery.</p></li>
+ <li><div class="small-label">LA28 GAMES</div><h3>Activate &amp; listen</h3><p>Run Hubs, expert Q&amp;A, and visitor feedback.</p></li>
+</ol>
+<div class="delivery-budget">
+ <div class="pilot-panel"><div class="small-label">PROPOSED USC PILOT</div><strong>60–80</strong><p>target-segment participants<br>in a four-hour pilot.</p><p>Ten 20-minute sessions.<br>One onsite lead and two trained staff, with specialists joining scheduled Q&amp;A.</p></div>
+ <div><table class="budget-table"><caption>Proposed Campaign Budget Allocation</caption><tbody>
+<tr><th scope="row">Displays, transport &amp; onsite delivery<span class="budget-bar" aria-hidden="true"><span style="width:40%"></span></span></th><td>40%</td></tr><tr><th scope="row">Content, creators &amp; paid promotion<span class="budget-bar" aria-hidden="true"><span style="width:25%"></span></span></th><td>25%</td></tr><tr><th scope="row">Webpage development &amp; maintenance<span class="budget-bar" aria-hidden="true"><span style="width:15%"></span></span></th><td>15%</td></tr><tr><th scope="row">Community discussions &amp; CRM<span class="budget-bar" aria-hidden="true"><span style="width:10%"></span></span></th><td>10%</td></tr><tr><th scope="row">Contingency reserve<span class="budget-bar" aria-hidden="true"><span style="width:10%"></span></span></th><td>10%</td></tr></tbody></table><p class="fine-print" style="margin-top:16px">Allocation percentages, not a stated total budget. Excludes sponsorship fees, aircraft operations, and permanent vertiport infrastructure.</p></div></div>
+</section>
+<section class="project-section" id="measurement"><div class="section-top"><div class="section-label">09 / Measurement &amp; Continuity</div><div class="section-index">09</div></div>
+<h2 class="section-heading">Measure belief and understanding.<br>Not just attention.</h2>
+<p class="lead">Proposed campaign objectives from the source plan—not measured results.</p>
+<div class="target-grid">
+ <div class="target"><strong>+20%</strong><h3>Brand Awareness</h3><p>Increase aided awareness before LA28.</p></div>
+ <div class="target"><strong>≥60%</strong><h3>Understanding</h3><p>Engaged consumers understand Midnight’s core value.</p></div>
+ <div class="target"><strong>+10 pp</strong><h3>Safety &amp; Trust</h3><p>Improve positive safety and trust perceptions.</p></div>
+ <div class="target"><strong>+15 pp</strong><h3>Consideration</h3><p>Increase willingness to consider future use.</p></div>
+</div>
+<p class="fine-print">pp = percentage points. Survey wording, baselines, and fieldwork would be finalized during campaign preparation.</p>
+<div class="evaluation-grid">
+ <div><h3>Compare before and after.</h3><p>Use the same core survey questions at baseline and follow-up, comparing results by campaign exposure and audience tier.</p></div>
+ <div><h3>Read the full journey.</h3><p>Connect survey results with attendance, completed simulations, FAQs, media reach, and consent-based subscriptions.</p></div>
+</div>
+<div class="measure-path">Exposure <span>→</span> Website visit <span>→</span> Completed simulation <span>→</span> Voluntary subscription</div>
+<p class="fine-print" style="margin-top:12px">Engagement, subscription, and willingness to consider future use are separate measures.</p>
+<div class="review-list">
+ <details><summary>Review &amp; optimization</summary><p class="detail-copy">Use the 2027 USC pilot to refine the experience. Review monthly before LA28, monitor feedback during the Games, and compare post-Games results with baseline. Low clicks call for a clearer next step; low completion suggests simplifying the simulation; recurring concerns inform expert content.</p></details>
+ <details><summary>Readiness &amp; responsible promotion</summary><p class="detail-copy">Verify permissions, staffing, materials, and linked service readiness four weeks before each activation. Operators confirm approvals and readiness before any service promotion. If approvals or operations are delayed, pause affected promotions and use clearly identified ground simulations.</p></details>
+ <details><summary>Post-Games &amp; community follow-up</summary><p class="detail-copy">Within one month, review delivery and hand consent-based records to CRM. Provide relevant updates for three months and review web content monthly. Once sites are confirmed, meet with 15–20 residents and share answers within ten working days.</p></details>
+</div>
+</section>
+<div class="closing"><p>The first conversion is understanding.<br>The next is confidence.</p></div>
+<footer class="footer"><span>ARCHER AVIATION / INTEGRATED MARKETING STRATEGY</span></footer>
+</main>
+</div>
+
+
+<script>
+const tripTabs = Array.from(document.querySelectorAll('[role="tab"]'));
+function selectTrip(tab, moveFocus = false) {
+ tripTabs.forEach(item => {
+  const active = item === tab;
+  item.setAttribute('aria-selected', String(active));
+  item.tabIndex = active ? 0 : -1;
+  document.getElementById(item.getAttribute('aria-controls')).hidden = !active;
+ });
+ if (moveFocus) tab.focus();
+}
+tripTabs.forEach((tab, index) => {
+ tab.addEventListener('click', () => selectTrip(tab));
+ tab.addEventListener('keydown', event => {
+  let next;
+  if (event.key === 'ArrowRight') next = (index + 1) % tripTabs.length;
+  if (event.key === 'ArrowLeft') next = (index - 1 + tripTabs.length) % tripTabs.length;
+  if (event.key === 'Home') next = 0;
+  if (event.key === 'End') next = tripTabs.length - 1;
+  if (next !== undefined) { event.preventDefault(); selectTrip(tripTabs[next], true); }
+ });
+});
+</script>
+</body>
+</html>

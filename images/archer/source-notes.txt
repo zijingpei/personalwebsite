@@ -1,0 +1,12 @@
+Archer Aviation page assets
+
+Source: user-supplied Archer Aviation Final.pdf.
+
+midnight-hero.png: page 6
+midnight-detail.png: page 5
+archer-flight.png: page 4, supporting aircraft image (not represented as a specific current model)
+la-mobility-vision.png: page 4, illustrative future venue / mobility vision
+
+Images were extracted unchanged from the supplied presentation. They may include renderings. No additional AI-generated aircraft or event photographs were used.
+
+Background colors sampled from the source presentation: #031322 (top), #152533 (bottom). Cyan accents interpret the original deck's electric-blue highlights.
